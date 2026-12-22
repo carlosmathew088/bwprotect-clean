@@ -1,1 +1,24 @@
-
+{
+  "schemaVersion": 1,
+  "id": "bwprotect",
+  "version": "1.0.0",
+  "name": "Bedwars Map Protect",
+  "description": "Protects pre-built map blocks from players, TNT, and fire charges.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.bwprotect.BwProtectMod"
+    ]
+  },
+  "mixins": [
+    "bwprotect.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.22",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": ">=0.92.2+1.20.1"
+  }
+}
